@@ -64,5 +64,118 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Filings MCP is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://filingsmcp.com/?ref=apisio
+Filings MCP provides an SEC filings API and MCP server for AI agents, offering access to company filings dating back to 1994, full-text search since 2001, quarterly fund holdings since 2013, and insider and congressional trades. The service enables AI assistants to retrieve annual, quarterly, and current reports, prospectuses, and fund holdings for US public companies, with a free tier of 1,000 credits per month.
+
+**Areas:** Company · SEC · Filings · API · AI
+
+## Filings MCP on APIs.io
+
+Everything profiled for Filings MCP is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/filingsmcp-com/](https://apis.io/providers/filingsmcp-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Filings MCP API](https://apis.io/apis/filingsmcp-com/filings-mcp-api/) — SEC filings API providing access to company filings, fund holdings, insider trades and related data.
+- [Filings MCP Api API](https://apis.io/apis/filingsmcp-com/filings-mcp-api-api/) — Company filings since 1994, full-text search across filings since 2001, quarterly fund holdings, insider and congress trades and reported financial…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Filingsmcp Com Context](https://apis.io/jsonld/filingsmcp-com/filingsmcp-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Filings MCP API Rules](https://apis.io/rules/filingsmcp-com/filingsmcp-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Filings MCP Authentication](https://apis.io/security/filingsmcp-com/filingsmcp-com-authentication/)
+- [Filings MCP Domain Security](https://apis.io/security/filingsmcp-com/filingsmcp-com-domain-security/)
+- [Filings MCP Vulnerability Disclosure](https://apis.io/security/filingsmcp-com/filingsmcp-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Filings MCP Plans Pricing](https://apis.io/plans/filingsmcp-com/filingsmcp-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://filingsmcp.com/?ref=apisio)
+- [Documentation](https://filingsmcp.com/docs)
+- [Getting started](https://filingsmcp.com/connect)
+- [Pricing](https://filingsmcp.com/pricing)
+- [Blog](https://filingsmcp.com/blog)
+- [Terms of service](https://filingsmcp.com/terms)
+- [Privacy policy](https://filingsmcp.com/privacy)
+- [Status](https://filingsmcp.com/status)
+
+## API Evangelist rating
+
+**Kin Score 50.8** — developing · rubric 0.30.0 · scored 2026-12-16
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 36.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 59.1 |
+
+**Agent readiness 35.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 31.9** — Securities & Market Data
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/filingsmcp-com/](https://apis.io/providers/filingsmcp-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Filings MCP: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/filingsmcp-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
